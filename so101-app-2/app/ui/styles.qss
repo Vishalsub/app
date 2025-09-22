@@ -1,0 +1,260 @@
+/*
+    Modern Flat Design Stylesheet for SO-101 Control Suite
+    Clean, minimal design with flat colors and modern typography
+*/
+
+QMainWindow {
+    background-color: #f8f9fa;
+    color: #212529;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+/* Ensure all text is visible */
+QWidget {
+    color: #212529;
+}
+
+QLabel {
+    color: #212529;
+    background-color: transparent;
+}
+
+/* Navigation Tree */
+QTreeWidget {
+    background-color: #ffffff;
+    border: none;
+    border-right: 1px solid #e9ecef;
+    selection-background-color: #007bff;
+    selection-color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QTreeWidget::item {
+    padding: 12px 16px;
+    border: none;
+    color: #495057;
+}
+
+QTreeWidget::item:selected {
+    background-color: #007bff;
+    color: #ffffff;
+    border-radius: 6px;
+    margin: 2px 8px;
+}
+
+QTreeWidget::item:hover {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    margin: 2px 8px;
+}
+
+/* Modern Card Design */
+.glassCard {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    color: #212529;
+}
+
+.glassCard QLabel {
+    color: #212529;
+    background-color: transparent;
+}
+
+/* Responsive Design */
+QWidget[class="camera-panel"] {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    color: #212529;
+    min-width: 300px;
+    min-height: 200px;
+}
+
+QWidget[class="camera-panel"]:hover {
+    border-color: #007bff;
+}
+
+.logoLabel {
+    qproperty-alignment: 'AlignCenter';
+    padding: 16px;
+}
+
+.titleLabel {
+    font-size: 24px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 8px;
+}
+
+.subtitleLabel {
+    font-size: 16px;
+    color: #495057;
+    line-height: 1.5;
+}
+
+/* Modern Button Styles */
+QPushButton {
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 20px;
+}
+
+QPushButton:hover {
+    background-color: #0056b3;
+}
+
+QPushButton:pressed {
+    background-color: #004085;
+}
+
+/* Secondary Button */
+QPushButton[class="secondary"] {
+    background-color: #6c757d;
+}
+
+QPushButton[class="secondary"]:hover {
+    background-color: #545b62;
+}
+
+/* Success Button */
+QPushButton[class="success"] {
+    background-color: #28a745;
+}
+
+QPushButton[class="success"]:hover {
+    background-color: #1e7e34;
+}
+
+/* Danger Button */
+QPushButton[class="danger"] {
+    background-color: #dc3545;
+}
+
+QPushButton[class="danger"]:hover {
+    background-color: #c82333;
+}
+
+/* Camera Control Buttons */
+QPushButton[class="camera-control"] {
+    background-color: #ffffff;
+    border: 2px solid #007bff;
+    color: #007bff;
+    border-radius: 50px;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    min-width: 60px;
+    min-height: 60px;
+}
+
+QPushButton[class="camera-control"]:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+QPushButton[class="camera-control"]:pressed {
+    background-color: #0056b3;
+}
+
+/* Camera Control Panel */
+QWidget[class="camera-panel"] {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 20px;
+    color: #212529;
+}
+
+/* Status Labels */
+QLabel[class="status-enabled"] {
+    color: #28a745;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+QLabel[class="status-disabled"] {
+    color: #dc3545;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Form Elements */
+QLineEdit {
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+QLineEdit:focus {
+    border-color: #007bff;
+}
+
+QCheckBox {
+    font-size: 14px;
+    color: #495057;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #e9ecef;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #007bff;
+    border-color: #007bff;
+    image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCAxMiAxMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDNMNC41IDguNUwyIDYiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=);
+}
+
+/* Progress Bar */
+QProgressBar {
+    border: none;
+    border-radius: 8px;
+    background-color: #e9ecef;
+    height: 8px;
+}
+
+QProgressBar::chunk {
+    background-color: #007bff;
+    border-radius: 8px;
+}
+
+/* Tab Widget */
+QTabWidget::pane {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+QTabBar::tab {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-bottom: none;
+    padding: 12px 24px;
+    margin-right: 2px;
+    border-radius: 8px 8px 0 0;
+}
+
+QTabBar::tab:selected {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ffffff;
+    color: #007bff;
+    font-weight: 600;
+}
+
+QTabBar::tab:hover {
+    background-color: #e9ecef;
+}
